@@ -24,7 +24,8 @@ class DashboardPage extends StatelessWidget {
           return Column(
             children: [
               Expanded(
-                child: (viewModel.btcPrice == null ||
+                child:
+                    (viewModel.btcPrice == null ||
                         viewModel.mvrv == null ||
                         viewModel.mvrvHistory == null ||
                         viewModel.nupl == null)
@@ -60,6 +61,8 @@ class DashboardPage extends StatelessWidget {
                               ),
                               const SizedBox(height: 14),
                               NuplCard(nupl: viewModel.nupl!.nupl),
+                              const SizedBox(height: 16),
+                              const DataSourceCredit(),
                               const SizedBox(height: 20),
                             ],
                           ),
